@@ -1,0 +1,212 @@
+body {
+    margin: 0;
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #FDE7C0; /* Melón */
+    color: #000000;
+}
+
+/* ENCABEZADO */
+.header-principal {
+    background-color: #FDE7C0;
+    padding: 10px 30px;
+    border-bottom: 3px solid #C62828;
+}
+
+.contenedor-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.contenedor-header .logo {
+    width: 100px;
+    height: auto;
+    padding-left: 360px;
+}
+
+.contenedor-header h1 {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-size: 60px;
+    color:#B60000;
+    margin: 0;
+    text-shadow: 2px 2px 0 #fff, 3px 3px 0 #FFB6C1;
+    text-align: center;
+    padding-left: 510px;
+}
+
+/* NAVEGACIÓN */
+.menu-navegacion {
+    background-color: #B60000;
+    position: relative;
+}
+
+.menu-navegacion ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.menu-navegacion li {
+    margin: 0 20px;
+}
+
+.menu-navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+    text-decoration: underline;
+}
+
+/* Botón de cerrar sesión */
+.cerrar_sesion {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #B60000;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.cerrar_sesion:hover {
+    text-decoration: underline;
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background-color: #FDE7C0;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 2px solid #C62828;
+}
+
+/* Íconos Font Awesome */
+i {
+    margin-right: 6px;
+}
+
+/* CONTENIDO */
+.contenido {
+    max-width: 900px; 
+    margin: 30px auto; 
+    background-color: #fff; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* TABLA DE HISTORIAL DE COMPRAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+table th, table td {
+    padding: 12px 16px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #B60000;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #ffe0b2;
+}
+
+table a {
+    color: #B60000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+
+/* MEDIA QUERIES RESPONSIVAS */
+@media (max-width: 768px) {
+    .contenedor-header h1 {
+        font-size: 40px;
+    }
+
+    .cerrar_sesion {
+        position: static;
+        transform: none;
+        margin-top: 10px;
+    }
+
+    .menu-navegacion ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contenido {
+        padding: 10px;
+        margin: 20px;
+    }
+
+    table th, table td {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenedor-header h1 {
+        font-size: 28px;
+    }
+
+    .contenedor-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .cerrar_sesion {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+
+    .contenido {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    table th, table td {
+        font-size: 12px;
+    }
+}

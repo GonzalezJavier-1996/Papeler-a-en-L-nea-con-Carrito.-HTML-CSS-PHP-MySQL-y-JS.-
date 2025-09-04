@@ -1,0 +1,147 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 255, 255) !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #FDE7C0;
+    padding: 10px 30px;
+    border-bottom: 3px solid #C62828;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.titulo-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+}
+
+.titulo-header .titulo {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 85px;
+    color: #C62828;
+    margin: 0;
+    text-shadow: 2px 2px 0 #ffffff, 4px 4px 0 #FFB6C1;
+}
+
+.titulo-header .slogan {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 35px;
+    color: #C62828;
+    margin: 0;
+    text-shadow: 2px 2px 0 #ffffff, 4px 4px 0 #FFB6C1;
+}
+
+.logo-container img {
+    width: 120px;
+    height: auto;
+    padding-left: 869px;
+}
+.pie-pagina {
+    background-color: #FDE7C0;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 2px solid #C62828;
+}
+
+/* Íconos Font Awesome */
+i {
+    margin-right: 6px;
+}
+.titulo-formulario {
+    text-align: center;
+    font-size: 26px;
+    color: #C62828;
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 0 #ffffff, 2px 2px 0 #FFB6C1;
+}
+form {
+    background: #FDE7C0;
+    padding: 40px 50px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 850px;
+    margin: 40px auto;
+    box-sizing: border-box;
+    box-shadow: 0 6px 12px  #C62828;
+}
+
+form input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    color: #333;
+    box-sizing: border-box;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+    background-color: #FFF;
+}
+
+form input[type="submit"] {
+    background-color: #C62828;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background-color: #ec4a4ac2;
+}
+
+form input::placeholder {
+    color: #B60000;
+}
+
+.verContrasena {
+    position: relative;
+}
+
+.verContrasena input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+.verContrasena i {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888;
+}
+
+form i.fas {
+    font-size: 18px;
+}
+
+/* Estilos específicos para el campo de "Confirmar Contraseña" */
+#confirmar_contrasena {
+    margin-bottom: 20px; /* Espacio adicional si lo deseas */
+}

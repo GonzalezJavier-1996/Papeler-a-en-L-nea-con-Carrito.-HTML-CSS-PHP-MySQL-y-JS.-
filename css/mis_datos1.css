@@ -1,0 +1,154 @@
+/* Fondo general */
+body {
+    margin: 0;
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #FDE7C0; /* Melón */
+    color: #000;
+}
+
+/* ENCABEZADO */
+.header-principal {
+    background-color: #FDE7C0;
+    padding: 10px 30px;
+    border-bottom: 3px solid #C62828;
+}
+
+.contenedor-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.contenedor-header .logo {
+    width: 100px;
+    height: auto;
+    padding-left: 280px;
+}
+
+.contenedor-header h1 {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-size: 60px;
+    color:#B60000;
+    margin: 0;
+    text-shadow: 2px 2px 0 #fff, 3px 3px 0 #FFB6C1;
+    text-align: center;
+    padding-left: 395px;
+}
+
+/* NAVEGACIÓN */
+.menu-navegacion {
+    background-color: #B60000;
+    position: relative;
+}
+
+.menu-navegacion ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.menu-navegacion li {
+    margin: 0 20px;
+}
+
+.menu-navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+    text-decoration: underline;
+}
+
+/* Botón de cerrar sesión */
+.cerrar_sesion {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #B60000;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.cerrar_sesion:hover {
+    text-decoration: underline;
+}
+
+/* Contenedor principal blanco centrado */
+.contenedor-principal {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+table th {
+    background-color: #b60000;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+table td {
+    background-color: #f8f8f8;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* Botones */
+.centrar-boton, .centrar-boton1 {
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+}
+
+.centrar-boton a, .centrar-boton1 a,
+button.cambiar-principal {
+    background-color: #b60000;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.centrar-boton a:hover, .centrar-boton1 a:hover,
+button.cambiar-principal:hover {
+    background-color: #e60000;
+}
+
+/* Títulos de secciones */
+.direcciones_usuario h2,
+.nueva_tarjeta h2 {
+    color: #b60000;
+    margin-top: 30px;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión</title>
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Chewy&family=Dancing+Script:wght@400..700&family=DynaPuff:wght@400..700&family=Luxurious+Roman&family=Montserrat:ital,wght@0,500;1,500&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap" rel="stylesheet">
+    <script>
+        function verContra() {
+            const passwordField = document.getElementById("password");
+            const toggleIcon = document.getElementById("verContra");
+
+            if (passwordField.type === "password") {
+                passwordField.type = "text";
+                toggleIcon.classList.replace("fa-eye", "fa-eye-slash");
+            } else {
+                passwordField.type = "password";
+                toggleIcon.classList.replace("fa-eye-slash", "fa-eye");
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="titulo-header">
+                <h1 class="titulo">PAPELERÍA CREA +</h1>
+                <h1 class="slogan">DIBUJA, DISEÑA & CREA SIN LÍMITES</h1>
+            </div>
+            <div class="logo-container">
+                <img src="../imagenes/logo.png" alt="Papelería Crea+">
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <div class="inicioSesion">
+            <h2>INICIO DE SESIÓN</h2>
+            <form method="POST" action="../php/verificar_inicio_sesion.php">
+                <label>Usuario/Correo:</label>
+                <input type="text" id="correo" name="correo" placeholder="Introduce tu Usuario" required><br>
+
+                <label>Contraseña:</label>
+                <div class="verContrasena">
+                    <input type="password" id="password" name="password" placeholder="Introduce tu contraseña" required>
+                    <i class="fas fa-eye" id="verContra" onclick="verContra()"></i>
+                </div>
+                <input type="submit" value="ENTRAR">
+                <a href="../php/registro.php">REGISTRARSE</a>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="piePagina">
+            <a href="../paginas_pie_pagina/nosotros.html">Nosotros</a>
+            <a href="../paginas_pie_pagina/contacto.html">Contacto</a>
+            <a href="../paginas_pie_pagina/bolsaTrabajo.html">Bolsa de Trabajo</a>
+            <a href="../paginas_pie_pagina/avisoPrivacidad.html">Aviso de Privacidad</a></br>
+        </div>
+        <p>Papelería Crea+ &copy; <?= date('Y') ?> - Dibuja, Diseña & Crea Sin Límites.</p></br>
+        <p>Todos los derechos reservados</p>
+        <div class="redes">
+            <a href="https://www.facebook.com/tuPaginaDeFacebook" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/tuPaginaDeInstagram" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+    </footer>
+</body>
+</html>

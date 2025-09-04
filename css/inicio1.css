@@ -1,0 +1,284 @@
+body {
+    margin: 0;
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #FDE7C0; /* Melón */
+    color: #000000;
+}
+
+/* ENCABEZADO */
+.header-principal {
+    background-color: #FDE7C0;
+    padding: 10px 30px;
+    border-bottom: 3px solid #C62828;
+}
+
+.contenedor-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.contenedor-header .logo {
+    width: 100px;
+    height: auto;
+    padding-left: 280px;
+}
+
+.contenedor-header h1 {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-size: 60px;
+    color:#B60000;
+    margin: 0;
+    text-shadow: 2px 2px 0 #fff, 3px 3px 0 #FFB6C1;
+    text-align: center;
+    padding-left: 355px;
+}
+
+/* NAVEGACIÓN */
+.menu-navegacion {
+    background-color: #B60000;
+    position: relative;
+}
+
+.menu-navegacion ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.menu-navegacion li {
+    margin: 0 20px;
+}
+
+.menu-navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+    text-decoration: underline;
+}
+
+/* Botón de cerrar sesión */
+.cerrar_sesion {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #B60000;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.cerrar_sesion:hover {
+    text-decoration: underline;
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background-color: #FDE7C0;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 2px solid #C62828;
+}
+
+/* Íconos Font Awesome */
+i {
+    margin-right: 6px;
+}
+
+/* BURBUJA DEL CARRITO */
+.cart-bubble {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #ff4d4d;
+    color: white;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    cursor: pointer;
+    z-index: 9999;
+    transition: all 0.3s ease;
+}
+
+.cart-count {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: white;
+    color: #ff4d4d;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.cart-count.resaltar {
+    transform: scale(1.5);
+    background-color: #ff5722;
+    transition: all 0.3s ease;
+}
+
+/* CONTENEDOR DE PRODUCTOS */
+.contenedor-productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tarjeta-producto {
+    border: 1px solid #ff0000;
+    padding: 5px;
+    width: 100%;
+    max-width: 350px;
+    flex: 1 1 calc(25% - 20px);
+    text-align: center;
+    box-shadow: 0 4px 8px 0 #ff0000;
+    box-sizing: border-box;
+    border-radius: 5px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* EFECTO RESALTO AL PASAR EL RATÓN */
+.tarjeta-producto:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(255, 0, 0, 0.3);
+}
+
+/* Imagen del producto */
+.tarjeta-producto img {
+    display: block;
+    margin: 0 auto;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* Input de cantidad */
+.input-cantidad {
+    width: 50px;
+    height: 30px;
+    font-size: 14px;
+    text-align: center;
+    border: 1px solid #ff0000;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #333;
+    margin: 5px 0;
+}
+
+.input-cantidad:focus {
+    outline: none;
+    border-color: #ff0000;
+}
+
+/* Botón de agregar al carrito */
+.tarjeta-producto button {
+    padding: 5px 10px;
+    background-color: #B60000;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.tarjeta-producto button:hover {
+    background-color: #d83e3e;
+}
+
+/* Animación para el carrito */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+  40% {transform: translateY(-20px);}
+  60% {transform: translateY(-10px);}
+}
+
+.cart-animation {
+  animation: bounce 0.8s;
+}
+
+/* MEDIA QUERIES RESPONSIVAS */
+@media (max-width: 1024px) {
+    .tarjeta-producto {
+        flex: 1 1 calc(33.33% - 20px);
+    }
+
+    .contenedor-header h1 {
+        font-size: 40px;
+    }
+
+    .contenedor-header {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .tarjeta-producto {
+        flex: 1 1 calc(50% - 20px);
+    }
+
+    .menu-navegacion ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cerrar_sesion {
+        position: static;
+        margin-top: 10px;
+        transform: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .tarjeta-producto {
+        flex: 1 1 100%;
+    }
+
+    .cart-bubble {
+        width: 60px;
+        height: 60px;
+        font-size: 20px;
+    }
+
+    .cart-count {
+        width: 20px;
+        height: 20px;
+        font-size: 12px;
+    }
+}

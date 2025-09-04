@@ -1,0 +1,232 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 255, 255) !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #FDE7C0;
+    padding: 10px 30px;
+    border-bottom: 3px solid #C62828;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.titulo-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.titulo-header .titulo {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 85px;
+    color: #C62828;
+    margin: 0;
+    text-shadow: 2px 2px 0 #ffffff, 4px 4px 0 #FFB6C1;
+}
+
+.titulo-header .slogan {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 35px;
+    color: #C62828;
+    margin: 0;
+    text-shadow: 2px 2px 0 #ffffff, 4px 4px 0 #FFB6C1;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 120px;
+    height: auto;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+input[type="submit"]:hover {
+    background-color: #ffdd57;
+}
+
+a {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #C62828;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #FDE7C0;
+    color: #B60000;
+    padding: 20px;
+    text-align: center;
+    border-top: 3px solid #C62828;
+}
+
+.piePagina {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.piePagina a,
+.piePagina p {
+    margin: 0;
+    padding: 5px 10px;
+    color: #B60000;
+    text-decoration: none;
+}
+
+.piePagina a:hover {
+    text-decoration: underline;
+}
+
+.redes {
+    margin-top: 10px;
+}
+
+.redes a {
+    margin: 0 10px;
+    color: #B60000;
+    font-size: 20px;
+}
+
+.redes a:hover {
+    color: #ffdd57;
+}
+
+/* MEDIA QUERIES RESPONSIVE */
+@media (max-width: 768px) {
+    .titulo-header .titulo {
+        font-size: 45px;
+        text-align: center;
+    }
+
+    .titulo-header .slogan {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .logo-container {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .inicioSesion {
+        padding: 20px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+
+    .redes a {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .titulo-header .titulo {
+        font-size: 36px;
+    }
+
+    .titulo-header .slogan {
+        font-size: 18px;
+    }
+
+    .logo-container img {
+        width: 100px;
+    }
+}
+
+.aviso-privacidad-main {
+    max-width: 1000px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 30px 40px;
+    background-color: #fffaf0;
+    color: #333;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.7;
+    box-sizing: border-box;
+}
+
+.aviso h2 {
+    text-align: center;
+    color: #C62828;
+    font-family: 'Chewy', cursive;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.aviso h3 {
+    color: #B60000;
+    font-size: 1.3rem;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.aviso p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.aviso ul {
+    padding-left: 20px;
+    list-style-type: disc;
+    margin-bottom: 20px;
+}
+
+.aviso ul li {
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.fecha-aviso {
+    text-align: right;
+    color: #666;
+    font-style: italic;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}

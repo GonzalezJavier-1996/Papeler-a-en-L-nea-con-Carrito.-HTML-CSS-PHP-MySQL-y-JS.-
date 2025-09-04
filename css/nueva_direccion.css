@@ -1,0 +1,260 @@
+/* Estilos Generales */
+body {
+    margin: 0;
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #FFFFFF;
+    color: #000000;
+}
+
+/* ENCABEZADO */
+.header-principal {
+    background-color: #FDE7C0;
+    padding: 10px 30px;
+    border-bottom: 3px solid #C62828;
+}
+
+.contenedor-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.contenedor-header .logo {
+    width: 100px;
+    height: auto;
+    padding-left: 280px;
+}
+
+.contenedor-header h1 {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-size: 60px;
+    color:#B60000;
+    margin: 0;
+    text-shadow: 2px 2px 0 #fff, 3px 3px 0 #FFB6C1;
+    text-align: center;
+    padding-left: 395px;
+}
+
+/* NAVEGACIÓN */
+.menu-navegacion {
+    background-color: #B60000;
+    position: relative;
+}
+
+.menu-navegacion ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.menu-navegacion li {
+    margin: 0 20px;
+}
+
+.menu-navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+    text-decoration: underline;
+}
+
+/* Botón de cerrar sesión */
+.cerrar_sesion {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #B60000;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.cerrar_sesion:hover {
+    text-decoration: underline;
+}
+
+/* FORMULARIO */
+form {
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #FDE7C0;
+    border-radius: 8px;
+    max-width: 850px;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.1);
+    color: #B60000;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+form input,
+form select {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form input[type="submit"] {
+    background-color: #B60000;
+    color: white;
+    font-size: 18px;
+    padding: 12px 25px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+    cursor: pointer;
+    width: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+form input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background-color: #FDE7C0;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 2px solid #C62828;
+}
+
+.pie-pagina p {
+    margin: 0;
+}
+
+/* Íconos Font Awesome */
+i {
+    margin-right: 6px;
+}
+
+/* TABLA */
+table {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 1000px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin: 0 auto 30px;
+}
+
+th {
+    background-color: #B60000;
+    color: white;
+    font-weight: bold;
+}
+
+td, th {
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+/* Botones de acción */
+button {
+    background-color: #B60000;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    margin: 0 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #a82323;
+}
+
+/* SELECT */
+select {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #C62828;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+select:focus {
+    outline: none;
+    border-color: #B60000;
+    background-color: #ffffff;
+}
+
+option:checked {
+    background-color: #B60000;
+    color: white;
+}
+
+option:hover {
+    background-color: #fd0000;
+    color: white;
+}
+
+/* RESPONSIVIDAD */
+@media (max-width: 768px) {
+    .contenedor-header h1 {
+        font-size: 36px;
+        padding: 0 10px;
+    }
+
+    .menu-navegacion ul {
+        flex-direction: column;
+    }
+
+    .menu-navegacion li {
+        margin: 10px 0;
+    }
+
+    .cerrar_sesion {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        margin-top: 10px;
+    }
+
+    form {
+        margin: 20px;
+        padding: 15px;
+        width: 100%;
+    }
+
+    form input[type="submit"] {
+        width: 100%;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        width: 100%;
+    }
+}

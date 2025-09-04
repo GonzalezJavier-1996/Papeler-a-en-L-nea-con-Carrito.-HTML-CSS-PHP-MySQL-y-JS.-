@@ -1,0 +1,287 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 255, 255) !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #FDE7C0;
+    padding: 10px 30px;
+    border-bottom: 3px solid #C62828;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.titulo-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.titulo-header .titulo {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 85px;
+    color: #C62828;
+    margin: 0;
+    text-shadow: 2px 2px 0 #ffffff, 4px 4px 0 #FFB6C1;
+}
+
+.titulo-header .slogan {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 35px;
+    color: #C62828;
+    margin: 0;
+    text-shadow: 2px 2px 0 #ffffff, 4px 4px 0 #FFB6C1;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 120px;
+    height: auto;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+input[type="submit"]:hover {
+    background-color: #ffdd57;
+}
+
+a {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #C62828;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #FDE7C0;
+    color: #B60000;
+    padding: 20px;
+    text-align: center;
+    border-top: 3px solid #C62828;
+}
+
+.piePagina {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.piePagina a,
+.piePagina p {
+    margin: 0;
+    padding: 5px 10px;
+    color: #B60000;
+    text-decoration: none;
+}
+
+.piePagina a:hover {
+    text-decoration: underline;
+}
+
+.redes {
+    margin-top: 10px;
+}
+
+.redes a {
+    margin: 0 10px;
+    color: #B60000;
+    font-size: 20px;
+}
+
+.redes a:hover {
+    color: #ffdd57;
+}
+
+/* MEDIA QUERIES RESPONSIVE */
+@media (max-width: 768px) {
+    .titulo-header .titulo {
+        font-size: 45px;
+        text-align: center;
+    }
+
+    .titulo-header .slogan {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .logo-container {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .inicioSesion {
+        padding: 20px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+
+    .redes a {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .titulo-header .titulo {
+        font-size: 36px;
+    }
+
+    .titulo-header .slogan {
+        font-size: 18px;
+    }
+
+    .logo-container img {
+        width: 100px;
+    }
+}
+
+/* Contenedor principal del contenido */
+.bolsa_trabajo {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Secciones organizadas en columna */
+.bloque-horiz {
+    background-color: #fff5e6;
+    padding: 20px;
+    border: 2px solid #ffd180;
+    border-radius: 15px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Títulos principales de secciones */
+.bolsa_trabajo h2,
+.bolsa_trabajo h3 {
+    font-family: 'Chewy', cursive;
+    color: #B60000;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* Estilo de los párrafos */
+.bolsa_trabajo p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Estilo de listas */
+.bolsa_trabajo ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    font-size: 17px;
+    color: #444;
+}
+
+.bolsa_trabajo li {
+    margin-bottom: 10px;
+}
+
+/* Título principal de la página */
+.titulo {
+    text-align: center;
+    margin: 30px auto 10px;
+}
+
+.titulo h2 {
+    font-family: 'Chewy', cursive;
+    font-size: 48px;
+    color: #C62828;
+    margin: 0;
+}
+
+.titulo h1 {
+    font-family: 'Chewy', cursive;
+    font-size: 34px;
+    color: #C62828;
+    margin-top: 10px;
+}
+
+/* Estilo para strong (énfasis) */
+.bolsa_trabajo strong {
+    color: #C62828;
+    font-weight: bold;
+}
+
+/* Estilo para enlaces dentro de parrafos */
+.bolsa_trabajo a {
+    color: #C62828;
+    text-decoration: underline;
+}
+
+.bolsa_trabajo a:hover {
+    color: #ffab00;
+}
+
+/* Responsivo para secciones */
+@media (max-width: 768px) {
+    .bolsa_trabajo {
+        width: 95%;
+    }
+
+    .titulo h2 {
+        font-size: 30px;
+    }
+
+    .titulo h1 {
+        font-size: 20px;
+    }
+
+    .bolsa_trabajo h2,
+    .bolsa_trabajo h3 {
+        font-size: 24px;
+    }
+
+    .bolsa_trabajo p,
+    .bolsa_trabajo li {
+        font-size: 16px;
+    }
+}

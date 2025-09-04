@@ -1,0 +1,172 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 255, 255) !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #FDE7C0;
+    padding: 10px 30px;
+    border-bottom: 3px solid #C62828;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.titulo-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.titulo-header .titulo {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 85px;
+    color: #C62828;
+    margin: 0;
+    text-shadow: 2px 2px 0 #ffffff, 4px 4px 0 #FFB6C1;
+}
+
+.titulo-header .slogan {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 35px;
+    color: #C62828;
+    margin: 0;
+    text-shadow: 2px 2px 0 #ffffff, 4px 4px 0 #FFB6C1;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 120px;
+    height: auto;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+input[type="submit"]:hover {
+    background-color: #ffdd57;
+}
+
+a {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #C62828;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #FDE7C0;
+    color: #B60000;
+    padding: 20px;
+    text-align: center;
+    border-top: 3px solid #C62828;
+}
+
+.piePagina {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.piePagina a,
+.piePagina p {
+    margin: 0;
+    padding: 5px 10px;
+    color: #B60000;
+    text-decoration: none;
+}
+
+.piePagina a:hover {
+    text-decoration: underline;
+}
+
+.redes {
+    margin-top: 10px;
+}
+
+.redes a {
+    margin: 0 10px;
+    color: #B60000;
+    font-size: 20px;
+}
+
+.redes a:hover {
+    color: #ffdd57;
+}
+
+/* Sección principal con fondo blanco y centrado */
+.nosotros {
+    background-color: #fffaf0;
+    padding: 40px 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+/* Cada sección dentro de "nosotros" */
+.nosotros section {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-left: 6px solid #C62828;
+    background-color: #fffaf5;
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Encabezados de las secciones */
+.nosotros section h2 {
+    font-size: 28px;
+    color: #B60000;
+    margin-bottom: 10px;
+    font-family: 'Chewy', sans-serif;
+}
+
+/* Texto de las secciones */
+.nosotros section p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.titulo h2 {
+    font-size: 48px;
+    color: #B60000;
+    margin-bottom: 10px;
+    text-align: center;
+    font-family: 'Chewy', sans-serif;
+}

@@ -1,0 +1,283 @@
+body {
+    margin: 0;
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #FDE7C0;
+    color: #000000;
+}
+
+/* ENCABEZADO */
+.header-principal {
+    background-color: #FDE7C0;
+    padding: 10px 30px;
+    border-bottom: 3px solid #C62828;
+}
+
+.contenedor-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.contenedor-header .logo {
+    width: 100px;
+    height: auto;
+    padding-left: 280px;
+}
+
+.contenedor-header h1 {
+    font-family: 'Chewy', 'Archivo Black', sans-serif;
+    font-size: 60px;
+    color:#B60000;
+    margin: 0;
+    text-shadow: 2px 2px 0 #fff, 3px 3px 0 #FFB6C1;
+    text-align: center;
+    padding-left: 420px;
+}
+
+/* NAVEGACIÓN */
+.menu-navegacion {
+    background-color: #B60000;
+    position: relative;
+}
+
+.menu-navegacion ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.menu-navegacion li {
+    margin: 0 20px;
+}
+
+.menu-navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+    text-decoration: underline;
+}
+
+/* Botón de cerrar sesión */
+.cerrar_sesion {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #B60000;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.cerrar_sesion:hover {
+    text-decoration: underline;
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background-color: #FDE7C0;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 2px solid #C62828;
+}
+
+i {
+    margin-right: 6px;
+}
+
+/* TABLAS */
+table {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 1000px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin: 20px auto;
+}
+
+th {
+    background-color: #B60000;
+    color: white;
+    font-weight: bold;
+}
+
+td, th {
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+/* Botones */
+button {
+    background-color: #B60000;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    margin: 0 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button i {
+    margin: 0;
+}
+
+button:hover {
+    background-color: #a82323;
+}
+
+/* FORMULARIO FINALIZAR COMPRA */
+#form_finalizar {
+    text-align: center;
+    margin: 30px auto;
+}
+
+/* Contenedor del select y su label */
+#form_finalizar label[for="metodo_pago"] {
+    display: inline-block;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+#form_finalizar select#metodo_pago {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background-color: #fff;
+    transition: border-color 0.3s ease;
+    margin-top: 10px;
+}
+
+#metodo_pago:focus {
+    outline: none;
+    border-color: #B60000;
+}
+
+/* Botón Finalizar Compra */
+form button[type="submit"] {
+    background-color: #B60000;
+    font-size: 18px;
+    padding: 12px 25px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* Estilo para el total */
+tfoot tr {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #333;
+}
+
+tfoot td {
+    text-align: right;
+    padding: 10px 15px;
+    border-top: 2px solid #999;
+}
+
+tfoot td:nth-child(4),
+tfoot td:nth-child(5) {
+    color: #d9534f;
+    font-weight: 900;
+    font-size: 1.2em;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .contenedor-header h1 {
+        font-size: 36px;
+    }
+
+    .menu-navegacion ul {
+        flex-direction: column;
+    }
+
+    .menu-navegacion li {
+        margin: 10px 0;
+    }
+
+    .cerrar_sesion {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        margin-top: 10px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        width: 100%;
+    }
+
+    form button[type="submit"] {
+        width: 100%;
+    }
+
+    #form_finalizar {
+        width: 90%;
+    }
+
+    #form_finalizar label,
+    #form_finalizar select {
+        display: block;
+        text-align: left;
+        margin: 10px auto;
+    }
+
+    #form_finalizar select {
+        width: 100%;
+    }
+}
+
+.finalizar_compra {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 12px;
+}
+
+.formulario-compra {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.formulario-compra select,
+.formulario-compra button {
+    font-size: 16px;
+    padding: 10px 15px;
+    margin: 10px;
+    border-radius: 8px;
+}
